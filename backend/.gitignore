@@ -1,15 +1,23 @@
+# Python cache & compiled files
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
+
+# Virtual environments
 venv/
 env/
 ENV/
+
+# Environment files (never push)
 .env
+*.env
+.env.*
+
+# Logs
 *.log
 
-# ignore model files
-models/*.h5
-!models/.gitkeep
-*.h5
+# DO NOT ignore ML models
+# (TensorFlow .h5 files must be included)
+
