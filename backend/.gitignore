@@ -8,5 +8,8 @@ env/
 ENV/
 .env
 *.log
+
+# ignore model files
 models/*.h5
 !models/.gitkeep
+*.h5
