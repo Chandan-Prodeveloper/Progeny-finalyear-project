@@ -1,0 +1,4 @@
+backend/models/
+progeny-main/models/
+*.h5
+progeny-main/.env.local
